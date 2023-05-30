@@ -1,8 +1,8 @@
 Welcome to the ciborium wiki!
 
 [Heading 1](#heading)
-[Heading 2](#1.-heading)
 
+[Heading 2](#1.-heading)
 
 # Heading
 
